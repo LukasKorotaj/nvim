@@ -7,16 +7,6 @@ return {
   {
     import = "nvchad.blink.lazyspec",
 
-    opts = {
-      sources = {
-        per_filetype = {
-          sql = { "dbee", "buffer" },
-        },
-        providers = {
-          dbee = { name = "Dbee", module = "cmp-dbee.blink" },
-        },
-      },
-    },
   },
 
   -- These are some examples, uncomment them if you want to see them work!
@@ -47,7 +37,11 @@ return {
     config = function()
       require("dbee").setup()
     end,
+
+    -- Enable LSP
+    vim.lsp.enable "sqlls",
   },
+
   {
     "nvim-tree/nvim-tree.lua",
     opts = {
