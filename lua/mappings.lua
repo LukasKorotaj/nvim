@@ -41,3 +41,7 @@ map("n", "gW", function() builtin.lsp_dynamic_workspace_symbols() end , {desc = 
 
 -- Dbee
 map("n", "<leader>dt", function() require("dbee").toggle() end, {desc = "Dbee: Toggle"})
+
+map("i", "<S-BS>", "<ESC>vBgUEa")
+map("n", "<S-BS>", "vBgUE")
+
